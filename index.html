@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netflix Clone</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #111;
+  color: white;
+}
+
+/* Navbar */
+.nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  background: rgba(0,0,0,0.8);
+  z-index: 100;
+}
+
+.nav img {
+  height: 35px;
+}
+
+/* Banner */
+.banner {
+  background-image: url("https://wallpapers.com/images/featured/netflix-background-gs7hjuwvv2g0e9fj.jpg");
+  background-size: cover;
+  height: 80vh;
+  padding: 140px 40px;
+}
+
+.banner h1 {
+  font-size: 3rem;
+  max-width: 500px;
+}
+
+.banner p {
+  width: 45%;
+  margin-top: 10px;
+  font-size: 1rem;
+}
+
+.banner button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  background: red;
+  color: white;
+  border-radius: 4px;
+}
+
+/* Rows */
+.row {
+  margin-top: 30px;
+  padding: 20px;
+}
+
+.row h2 {
+  margin-bottom: 10px;
+}
+
+.row-posters {
+  display: flex;
+  overflow-x: auto;
+}
+
+.row-posters::-webkit-scrollbar {
+  display: none;
+}
+
+.poster {
+  width: 200px;
+  margin-right: 12px;
+  transition: transform 0.3s;
+  cursor: pointer;
+}
+
+.poster:hover {
+  transform: scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="nav">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Logonetflix.png">
+  <button style="background:red;color:white;border:none;padding:8px 15px;">Sign In</button>
+</div>
+
+<!-- Banner -->
+<div class="banner">
+  <h1>Unlimited movies, TV shows and more</h1>
+  <p>Watch anywhere. Cancel anytime.</p>
+  <button>Play</button>
+</div>
+
+<!-- Rows -->
+<div class="row">
+  <h2>Trending Now</h2>
+  <div class="row-posters">
+    <img class="poster" src="https://image.tmdb.org/t/p/w500/qJRB789ceLryrLvOKrZqLKr2CGf.jpg">
+    <img class="poster" src="https://image.tmdb.org/t/p/w500/9Gtg2DzBhmYamXBS1hKAhiwbBKS.jpg">
+    <img class="poster" src="https://image.tmdb.org/t/p/w500/xwA90BwZXTh8ke3CVsQlj8EOkFr.jpg">
+    <img class="poster" src="https://image.tmdb.org/t/p/w500/uJYYizSuA9Y3DCs0qS4qWvHfZg4.jpg">
+  </div>
+</div>
+
+<div class="row">
+  <h2>Netflix Originals</h2>
+  <div class="row-posters">
+    <img class="poster" src="https://image.tmdb.org/t/p/w500/34nDCQZwaEvsy4CFO5hkGRFDCVU.jpg">
+    <img class="poster" src="https://image.tmdb.org/t/p/w500/wHa6KOJAoNTFLFtp7wguUJKSnju.jpg">
+    <img class="poster" src="https://image.tmdb.org/t/p/w500/e1mjopzAS2KNsvpbpahQ1a6SkSn.jpg">
+  </div>
+</div>
+
+<script>
+console.log("Netflix Clone Loaded Successfully 🎬");
+</script>
+
+</body>
+</html>
